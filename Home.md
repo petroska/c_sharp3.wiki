@@ -6,4 +6,4 @@ check my awesome projects
 
 
 
-You can also fing me in my [blog](http://petrosprojects.blogspot.gr/) and [site](Also check my  blog: http://petrosprojects.blogspot.gr/ and site: http://petros.karakonstantis.gr/)
+You can also fing me in my [blog](http://petrosprojects.blogspot.gr/) and [site](http://petros.karakonstantis.gr/)
